@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinclong Laundry - Laundry Kiloan & Satuan, Antar Jemput</title>
+<meta name="description" content="Laundry kiloan dan satuan, cucian tidak dicampur, bersih, wangi, dan tepat waktu. Antar jemput gratis. Pesan lewat WhatsApp.">
+<meta name="theme-color" content="#0b66d6">
+<style>
+:root{--p:#0b66d6;--p-dark:#0a4fa8;--p-soft:#e8f1fd;--ink:#14213d;--muted:#5b6578;--bg:#f7f9fc;--card:#fff;--wa:#1faa59;--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e6ebf3}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--p);letter-spacing:-.02em}
+nav a{margin-left:18px;font-size:.92rem;color:var(--muted)}
+nav a:hover{color:var(--p)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:1rem;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(31,170,89,.3)}
+.btn-ghost{background:#fff;color:var(--p);border:2px solid var(--p-soft)}
+.btn-sm{padding:8px 16px;font-size:.9rem}
+.hero{padding:56px 0 40px;background:linear-gradient(180deg,var(--p-soft),var(--bg))}
+.hero .wrap{display:grid;gap:32px;grid-template-columns:1.1fr .9fr;align-items:center}
+.eyebrow{display:inline-block;background:#fff;color:var(--p);font-weight:700;font-size:.8rem;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;letter-spacing:-.03em;margin-bottom:14px}
+.lead{color:var(--muted);font-size:1.08rem;margin-bottom:24px;max-width:46ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.badge{background:#fff;border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600;color:var(--ink);box-shadow:0 1px 3px rgba(20,33,61,.08)}
+.hero-card{background:#fff;border-radius:24px;padding:26px;box-shadow:0 20px 50px rgba(11,102,214,.14)}
+.hero-card h3{margin-bottom:6px}
+.hero-card small{color:var(--muted)}
+section{padding:52px 0}
+h2{font-size:1.7rem;letter-spacing:-.02em;margin-bottom:6px}
+.sub{color:var(--muted);margin-bottom:28px}
+.grid{display:grid;gap:16px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border-radius:var(--r);padding:22px;box-shadow:0 2px 10px rgba(20,33,61,.06)}
+.ico{font-size:1.8rem;margin-bottom:8px}
+.price{font-size:1.4rem;font-weight:800;color:var(--p);margin:6px 0}
+.price small{font-size:.8rem;color:var(--muted);font-weight:600}
+.step-n{width:34px;height:34px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:10px}
+.alt{background:#fff}
+label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid #d6dde9;border-radius:12px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--p-soft);border-color:var(--p)}
+.two{display:grid;gap:24px;grid-template-columns:1fr 1fr}
+.calc-out{background:var(--p-soft);border-radius:12px;padding:14px;margin-top:14px;font-weight:700;font-size:1.15rem}
+.calc-out small{display:block;font-weight:500;color:var(--muted);font-size:.8rem}
+.quote{font-style:italic;color:var(--ink)}
+.who{margin-top:10px;font-size:.88rem;color:var(--muted)}
+.stars{color:#f5a623}
+details{background:#fff;border-radius:12px;padding:14px 18px;box-shadow:0 1px 6px rgba(20,33,61,.06);margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin-top:8px;color:var(--muted)}
+iframe{width:100%;height:320px;border:0;border-radius:var(--r)}
+footer{background:var(--ink);color:#cfd7e6;padding:34px 0;font-size:.92rem}
+footer a{color:#fff;font-weight:600}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;color:#fff;font-size:1.6rem;box-shadow:0 8px 22px rgba(31,170,89,.45)}
+@media(max-width:760px){.hero .wrap,.two{grid-template-columns:1fr}nav a{display:none}}
+</style>
+</head>
+<body>
+
+<script>
+/* ========= UBAH DATA KLIEN DI SINI SAJA ========= */
+const CONFIG = {
+  name: "Kinclong Laundry",
+  tagline: "Cucian tidak dicampur, bersih, wangi, dan tepat waktu.",
+  intro: "Laundry kiloan dan satuan dengan antar jemput gratis. Pesan lewat WhatsApp, kami jemput, cuci, lalu antar kembali.",
+  phone: "6281200000000",              // format 62 tanpa 0 di depan
+  phoneDisplay: "0812-0000-0000",
+  address: "Jl. Contoh Raya No. 1, Beji, Depok",
+  mapQuery: "Laundry Beji Depok",     // nama usaha + kota, dipakai untuk peta
+  hours: "Setiap hari, 07.00 - 21.00",
+  areas: ["Beji", "Kukusan", "Pondok Cina", "Tanah Baru"],
+  freeDeliveryNote: "Gratis antar jemput dalam radius 5 km (min. 5 kg).",
+  turnaround: "Reguler 2 hari, Express 6 jam",
+  badges: ["Cucian tidak dicampur", "Parfum premium", "Garansi cuci ulang"],
+  services: [
+    { icon: "👕", name: "Kiloan Reguler", price: 7000, unit: "kg", desc: "Cuci, kering, setrika, lipat. Selesai 2 hari." },
+    { icon: "⚡", name: "Kiloan Express", price: 12000, unit: "kg", desc: "Selesai 6 jam untuk cucian mendesak." },
+    { icon: "🧥", name: "Satuan Premium", price: 15000, unit: "pcs", desc: "Jas, gaun, jaket, dan pakaian khusus." },
+    { icon: "👟", name: "Cuci Sepatu", price: 35000, unit: "pasang", desc: "Cuci dalam dan luar, tanpa merusak bahan." },
+    { icon: "🛏️", name: "Bedcover & Selimut", price: 30000, unit: "pcs", desc: "Bersih, wangi, dan kering sempurna." },
+    { icon: "🧺", name: "Karpet", price: 15000, unit: "m²", desc: "Cuci karpet dan permadani." }
+  ],
+  steps: [
+    ["Pesan lewat WhatsApp", "Isi formulir di bawah atau chat langsung."],
+    ["Kami jemput", "Kurir datang ke rumah Anda sesuai jam yang disepakati."],
+    ["Dicuci dengan rapi", "Setiap pelanggan dicuci terpisah, tidak dicampur."],
+    ["Diantar kembali", "Cucian bersih, wangi, dan terlipat sampai di depan pintu."]
+  ],
+  testimonials: [
+    { text: "Cucian wangi, rapi, dan selalu tepat waktu. Antar jemputnya sangat membantu.", who: "Rina, Beji" },
+    { text: "Sepatu putih saya kembali seperti baru. Harganya masuk akal.", who: "Dimas, Kukusan" },
+    { text: "Pesan lewat WhatsApp mudah, balasnya cepat. Langganan sejak awal tahun.", who: "Siti, Pondok Cina" }
+  ],
+  faqs: [
+    ["Berapa lama cucian selesai?", "Reguler 2 hari kerja. Express selesai dalam 6 jam, tergantung antrean."],
+    ["Apakah cucian dicampur dengan pelanggan lain?", "Tidak. Setiap pesanan dicuci terpisah."],
+    ["Bagaimana jika ada pakaian rusak atau hilang?", "Hubungi kami maksimal 1x24 jam setelah cucian diterima. Kami bertanggung jawab sesuai kesepakatan."],
+    ["Metode pembayaran apa saja?", "Tunai, transfer bank, dan QRIS."]
+  ]
+};
+/* ================================================ */
+</script>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#" id="logo"></a>
+    <nav><a href="#layanan">Layanan</a><a href="#pesan">Pesan</a><a href="#faq">FAQ</a><a href="#lokasi">Lokasi</a></nav>
+    <a class="btn btn-wa btn-sm" id="topWa" target="_blank" rel="noopener">Chat WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Laundry antar jemput</span>
+        <h1 id="h1"></h1>
+        <p class="lead" id="intro"></p>
+        <div class="cta">
+          <a class="btn btn-wa" id="heroWa" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+          <a class="btn btn-ghost" href="#layanan">Lihat harga</a>
+        </div>
+        <div class="badges" id="badges"></div>
+      </div>
+      <div class="hero-card">
+        <h3>Info singkat</h3>
+        <p id="infoHours"></p>
+        <p id="infoTurn"></p>
+        <p id="infoDeliv"></p>
+        <p style="margin-top:10px"><small id="infoAreas"></small></p>
+      </div>
+    </div>
+  </div>
+
+  <section id="layanan">
+    <div class="wrap">
+      <h2>Layanan &amp; harga</h2>
+      <p class="sub">Harga jelas di awal, tanpa biaya tersembunyi.</p>
+      <div class="grid g3" id="services"></div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Cara kerjanya</h2>
+      <p class="sub">Empat langkah, Anda tinggal menunggu cucian bersih.</p>
+      <div class="grid g3" id="steps"></div>
+    </div>
+  </section>
+
+  <section id="pesan">
+    <div class="wrap two">
+      <div class="card">
+        <h2 style="font-size:1.35rem">Pesan sekarang</h2>
+        <p class="sub" style="margin-bottom:6px">Isi data, lalu kirim lewat WhatsApp.</p>
+        <form id="orderForm">
+          <label for="nama">Nama</label>
+          <input id="nama" required placeholder="Nama Anda">
+          <label for="layananSel">Layanan</label>
+          <select id="layananSel"></select>
+          <label for="alamat">Alamat jemput</label>
+          <textarea id="alamat" rows="2" required placeholder="Alamat lengkap"></textarea>
+          <label for="catatan">Catatan (opsional)</label>
+          <input id="catatan" placeholder="Misal: jemput sore, parfum lavender">
+          <button class="btn btn-wa" style="margin-top:16px;width:100%;justify-content:center" type="submit">Kirim pesanan via WhatsApp</button>
+        </form>
+      </div>
+      <div class="card">
+        <h2 style="font-size:1.35rem">Hitung estimasi</h2>
+        <p class="sub" style="margin-bottom:6px">Perkiraan biaya sebelum memesan.</p>
+        <label for="calcSvc">Layanan</label>
+        <select id="calcSvc"></select>
+        <label for="calcQty" id="calcQtyLbl">Jumlah</label>
+        <input id="calcQty" type="number" min="1" value="5">
+        <div class="calc-out" id="calcOut"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Kata pelanggan</h2>
+      <p class="sub">Contoh ulasan. Ganti dengan ulasan asli klien.</p>
+      <div class="grid g3" id="testi"></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>Pertanyaan umum</h2>
+      <p class="sub">Jawaban cepat sebelum Anda bertanya.</p>
+      <div id="faqs"></div>
+    </div>
+  </section>
+
+  <section id="lokasi" class="alt">
+    <div class="wrap two">
+      <div>
+        <h2>Lokasi &amp; kontak</h2>
+        <p class="sub" id="addr"></p>
+        <p id="hoursBottom" style="margin-bottom:16px"></p>
+        <a class="btn btn-wa" id="bottomWa" target="_blank" rel="noopener">Hubungi kami</a>
+      </div>
+      <iframe id="map" loading="lazy" title="Peta lokasi"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong id="fName"></strong> · <span id="fAddr"></span></p>
+    <p style="margin-top:6px">WhatsApp: <a id="fWa" target="_blank" rel="noopener"></a></p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" target="_blank" rel="noopener" aria-label="Chat WhatsApp">💬</a>
+
+<script>
+(function(){
+  const C = CONFIG;
+  const $ = id => document.getElementById(id);
+  const rp = n => "Rp " + Number(n).toLocaleString("id-ID");
+  const wa = text => "https://wa.me/" + C.phone + (text ? "?text=" + encodeURIComponent(text) : "");
+  const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+
+  document.title = C.name + " - " + C.tagline;
+  $("logo").textContent = C.name;
+  $("h1").textContent = C.tagline;
+  $("intro").textContent = C.intro;
+  $("infoHours").textContent = "🕒 " + C.hours;
+  $("infoTurn").textContent = "⏱️ " + C.turnaround;
+  $("infoDeliv").textContent = "🚚 " + C.freeDeliveryNote;
+  $("infoAreas").textContent = "Area layanan: " + C.areas.join(", ");
+  $("addr").textContent = C.address;
+  $("hoursBottom").textContent = "Jam buka: " + C.hours;
+  $("fName").textContent = C.name;
+  $("fAddr").textContent = C.address;
+  $("fWa").textContent = C.phoneDisplay;
+
+  const hello = "Halo " + C.name + ", saya mau tanya layanan laundry.";
+  ["topWa","heroWa","bottomWa","fab","fWa"].forEach(id => $(id).href = wa(hello));
+
+  $("badges").innerHTML = C.badges.map(b => '<span class="badge">✓ ' + esc(b) + '</span>').join("");
+
+  $("services").innerHTML = C.services.map(s =>
+    '<div class="card"><div class="ico">' + esc(s.icon) + '</div><h3>' + esc(s.name) + '</h3>' +
+    '<div class="price">' + rp(s.price) + ' <small>/ ' + esc(s.unit) + '</small></div><p style="color:var(--muted)">' + esc(s.desc) + '</p></div>'
+  ).join("");
+
+  $("steps").innerHTML = C.steps.map((s, i) =>
+    '<div class="card"><div class="step-n">' + (i + 1) + '</div><h3>' + esc(s[0]) + '</h3><p style="color:var(--muted)">' + esc(s[1]) + '</p></div>'
+  ).join("");
+
+  $("testi").innerHTML = C.testimonials.map(t =>
+    '<div class="card"><div class="stars">★★★★★</div><p class="quote">"' + esc(t.text) + '"</p><p class="who">' + esc(t.who) + '</p></div>'
+  ).join("");
+
+  $("faqs").innerHTML = C.faqs.map(f =>
+    '<details><summary>' + esc(f[0]) + '</summary><p>' + esc(f[1]) + '</p></details>'
+  ).join("");
+
+  const opts = C.services.map((s, i) => '<option value="' + i + '">' + esc(s.name) + ' (' + rp(s.price) + '/' + esc(s.unit) + ')</option>').join("");
+  $("layananSel").innerHTML = opts;
+  $("calcSvc").innerHTML = opts;
+
+  function calc(){
+    const s = C.services[+$("calcSvc").value];
+    const q = Math.max(1, +$("calcQty").value || 1);
+    $("calcQtyLbl").textContent = "Jumlah (" + s.unit + ")";
+    $("calcOut").innerHTML = rp(s.price * q) + '<small>Estimasi. Harga akhir dikonfirmasi setelah cucian ditimbang.</small>';
+  }
+  $("calcSvc").addEventListener("change", calc);
+  $("calcQty").addEventListener("input", calc);
+  calc();
+
+  $("orderForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const s = C.services[+$("layananSel").value];
+    const lines = [
+      "Halo " + C.name + ", saya mau pesan laundry.",
+      "Nama: " + $("nama").value.trim(),
+      "Layanan: " + s.name,
+      "Alamat jemput: " + $("alamat").value.trim()
+    ];
+    const note = $("catatan").value.trim();
+    if (note) lines.push("Catatan: " + note);
+    window.open(wa(lines.join("\n")), "_blank", "noopener");
+  });
+
+  $("map").src = "https://www.google.com/maps?q=" + encodeURIComponent(C.mapQuery) + "&output=embed";
+
+  const ld = {
+    "@context": "https://schema.org", "@type": "LocalBusiness", name: C.name,
+    description: C.intro, telephone: "+" + C.phone,
+    address: { "@type": "PostalAddress", streetAddress: C.address, addressCountry: "ID" },
+    openingHours: C.hours, areaServed: C.areas
+  };
+  const tag = document.createElement("script");
+  tag.type = "application/ld+json";
+  tag.textContent = JSON.stringify(ld);
+  document.head.appendChild(tag);
+})();
+</script>
+</body>
+</html>
