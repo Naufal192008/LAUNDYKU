@@ -6,34 +6,68 @@
 <title>Kinclong Laundry - Laundry Kiloan & Satuan, Antar Jemput</title>
 <meta name="description" content="Laundry kiloan dan satuan, cucian tidak dicampur, bersih, wangi, dan tepat waktu. Antar jemput gratis. Pesan lewat WhatsApp.">
 <meta name="theme-color" content="#0b66d6">
+<meta property="og:title" content="Kinclong Laundry - Laundry Antar Jemput">
+<meta property="og:description" content="Cucian tidak dicampur, bersih, wangi, dan tepat waktu. Pesan lewat WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b66d6'/%3E%3Ccircle cx='50' cy='54' r='26' fill='none' stroke='white' stroke-width='8'/%3E%3Ccircle cx='50' cy='54' r='12' fill='white'/%3E%3C/svg%3E">
 <style>
-:root{--p:#0b66d6;--p-dark:#0a4fa8;--p-soft:#e8f1fd;--ink:#14213d;--muted:#5b6578;--bg:#f7f9fc;--card:#fff;--wa:#1faa59;--r:16px}
+:root{--p:#0b66d6;--p-dark:#0a4fa8;--p-soft:#e8f1fd;--accent:#ff7a1a;--ink:#14213d;--muted:#5b6578;--bg:#f7f9fc;--card:#fff;--wa:#1faa59;--r:16px}
 *{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e6ebf3}
+.demo{background:#fff7e6;color:#7a4b00;text-align:center;font-size:.82rem;padding:6px 12px;border-bottom:1px solid #ffe2b0}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #e6ebf3}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{font-weight:800;font-size:1.15rem;color:var(--p);letter-spacing:-.02em}
 nav a{margin-left:18px;font-size:.92rem;color:var(--muted)}
 nav a:hover{color:var(--p)}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:1rem;transition:transform .15s,box-shadow .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font-size:1rem;transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translateY(-1px)}
 .btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(31,170,89,.3)}
 .btn-ghost{background:#fff;color:var(--p);border:2px solid var(--p-soft)}
+.btn-line{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
 .btn-sm{padding:8px 16px;font-size:.9rem}
-.hero{padding:56px 0 40px;background:linear-gradient(180deg,var(--p-soft),var(--bg))}
-.hero .wrap{display:grid;gap:32px;grid-template-columns:1.1fr .9fr;align-items:center}
-.eyebrow{display:inline-block;background:#fff;color:var(--p);font-weight:700;font-size:.8rem;padding:6px 12px;border-radius:999px;margin-bottom:14px}
-h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;letter-spacing:-.03em;margin-bottom:14px}
-.lead{color:var(--muted);font-size:1.08rem;margin-bottom:24px;max-width:46ch}
+
+/* ===== Banner hero ===== */
+.hero{position:relative;color:#fff;background:linear-gradient(135deg,#0a4fa8 0%,#0b66d6 55%,#2f8bff 100%);padding:54px 0 96px;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero::before{width:340px;height:340px;right:-80px;top:-120px}
+.hero::after{width:200px;height:200px;left:-60px;bottom:40px}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:28px;grid-template-columns:1.1fr .9fr;align-items:center}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:70px;z-index:1}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);font-weight:700;font-size:.8rem;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;letter-spacing:-.03em;margin-bottom:14px}
+.lead{opacity:.92;font-size:1.06rem;margin-bottom:22px;max-width:46ch}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.chip{background:var(--accent);color:#fff;font-weight:700;font-size:.86rem;padding:7px 14px;border-radius:10px;box-shadow:0 4px 12px rgba(255,122,26,.35)}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.badge{background:#fff;border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600;color:var(--ink);box-shadow:0 1px 3px rgba(20,33,61,.08)}
-.hero-card{background:#fff;border-radius:24px;padding:26px;box-shadow:0 20px 50px rgba(11,102,214,.14)}
-.hero-card h3{margin-bottom:6px}
-.hero-card small{color:var(--muted)}
+.callnum{margin-top:20px;font-size:1.05rem;font-weight:700}
+.callnum span{display:block;font-size:.8rem;font-weight:500;opacity:.8}
+.callnum a{font-size:1.6rem;letter-spacing:.01em}
+.art{position:relative;display:grid;place-items:center}
+.art svg{width:100%;max-width:380px;height:auto;filter:drop-shadow(0 22px 30px rgba(0,0,0,.22))}
+.ribbon{position:absolute;z-index:2;left:2%;top:0;background:#ffd23f;color:#5a3d00;font-weight:800;font-size:.78rem;padding:8px 14px;border-radius:10px;transform:rotate(-6deg);box-shadow:0 6px 14px rgba(0,0,0,.18)}
+.promo{position:absolute;right:2%;bottom:14%;width:92px;height:92px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;line-height:1.1;box-shadow:0 10px 22px rgba(0,0,0,.25);transform:rotate(8deg)}
+.promo b{font-size:1.3rem;display:block}
+.promo small{font-size:.68rem;font-weight:700}
+
+/* ===== Info strip ===== */
+.strip{margin-top:-60px;position:relative;z-index:2}
+.strip .grid{background:#fff;border-radius:20px;padding:20px;box-shadow:0 14px 40px rgba(11,102,214,.16);grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.si{display:flex;gap:10px;align-items:flex-start}
+.si .i{font-size:1.4rem}
+.si b{display:block;font-size:.92rem}
+.si span{font-size:.85rem;color:var(--muted)}
+.status{display:inline-flex;align-items:center;gap:6px;font-weight:800}
+.dot{width:10px;height:10px;border-radius:50%;background:#aaa;display:inline-block}
+.status.open .dot{background:var(--wa);box-shadow:0 0 0 4px rgba(31,170,89,.2)}
+.status.open{color:var(--wa)}
+.status.closed{color:#c0392b}
+.status.closed .dot{background:#c0392b}
+
 section{padding:52px 0}
 h2{font-size:1.7rem;letter-spacing:-.02em;margin-bottom:6px}
 .sub{color:var(--muted);margin-bottom:28px}
@@ -51,9 +85,19 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--p-soft);border-c
 .two{display:grid;gap:24px;grid-template-columns:1fr 1fr}
 .calc-out{background:var(--p-soft);border-radius:12px;padding:14px;margin-top:14px;font-weight:700;font-size:1.15rem}
 .calc-out small{display:block;font-weight:500;color:var(--muted);font-size:.8rem}
-.quote{font-style:italic;color:var(--ink)}
+
+/* ===== Slider testimoni ===== */
+.slider{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:none}
+.slider::-webkit-scrollbar{display:none}
+.slide{flex:0 0 min(340px,86%);scroll-snap-align:start}
+.stars{color:#f5a623;letter-spacing:2px}
+.quote{font-style:italic;margin-top:6px}
 .who{margin-top:10px;font-size:.88rem;color:var(--muted)}
-.stars{color:#f5a623}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:8px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#cfd8e6;transition:all .2s}
+.dots i.on{background:var(--p);width:22px;border-radius:6px}
+.reviewcta{text-align:center;margin-top:18px}
+
 details{background:#fff;border-radius:12px;padding:14px 18px;box-shadow:0 1px 6px rgba(20,33,61,.06);margin-bottom:10px}
 summary{cursor:pointer;font-weight:700}
 details p{margin-top:8px;color:var(--muted)}
@@ -61,26 +105,43 @@ iframe{width:100%;height:320px;border:0;border-radius:var(--r)}
 footer{background:var(--ink);color:#cfd7e6;padding:34px 0;font-size:.92rem}
 footer a{color:#fff;font-weight:600}
 .fab{position:fixed;right:16px;bottom:16px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;color:#fff;font-size:1.6rem;box-shadow:0 8px 22px rgba(31,170,89,.45)}
-@media(max-width:760px){.hero .wrap,.two{grid-template-columns:1fr}nav a{display:none}}
+.bar{display:none}
+@media(max-width:760px){
+  .hero{padding:40px 0 90px}
+  .hero .wrap,.two{grid-template-columns:1fr}
+  .art{order:-1}
+  .art svg{max-width:260px}
+  nav a{display:none}
+  .fab{display:none}
+  .bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;padding:10px 12px;box-shadow:0 -6px 20px rgba(20,33,61,.12)}
+  body{padding-bottom:70px}
+  .strip{margin-top:-56px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
 <body>
 
 <script>
-/* ========= UBAH DATA KLIEN DI SINI SAJA ========= */
+/* =================== UBAH DATA KLIEN DI SINI SAJA =================== */
 const CONFIG = {
+  demo: false,                          // true = tampilkan strip "contoh tampilan" di atas
   name: "Kinclong Laundry",
   tagline: "Cucian tidak dicampur, bersih, wangi, dan tepat waktu.",
   intro: "Laundry kiloan dan satuan dengan antar jemput gratis. Pesan lewat WhatsApp, kami jemput, cuci, lalu antar kembali.",
-  phone: "6281200000000",              // format 62 tanpa 0 di depan
-  phoneDisplay: "0812-0000-0000",
+  phone: "6285710785244",                // format 62 tanpa 0 di depan
+  phoneDisplay: "0857-1078-5244",
   address: "Jl. Contoh Raya No. 1, Beji, Depok",
-  mapQuery: "Laundry Beji Depok",     // nama usaha + kota, dipakai untuk peta
-  hours: "Setiap hari, 07.00 - 21.00",
+  mapQuery: "Laundry Beji Depok",        // nama usaha + kota, dipakai untuk peta
+  openTime: "07:00",                     // jam buka (WIB), dipakai untuk status Buka/Tutup otomatis
+  closeTime: "21:00",
   areas: ["Beji", "Kukusan", "Pondok Cina", "Tanah Baru"],
   freeDeliveryNote: "Gratis antar jemput dalam radius 5 km (min. 5 kg).",
+  ribbon: "GRATIS ANTAR JEMPUT",         // kosongkan "" untuk menyembunyikan
   turnaround: "Reguler 2 hari, Express 6 jam",
-  badges: ["Cucian tidak dicampur", "Parfum premium", "Garansi cuci ulang"],
+  chips: ["Wangi", "Bersih", "Cepat"],
+  promo: null,                           // contoh: { big: "20%", small: "DISKON" } - isi HANYA jika promo benar-benar ada
+  reviewUrl: "",                         // link ulasan Google klien (tombol "Tulis ulasan"), kosongkan jika belum ada
   services: [
     { icon: "👕", name: "Kiloan Reguler", price: 7000, unit: "kg", desc: "Cuci, kering, setrika, lipat. Selesai 2 hari." },
     { icon: "⚡", name: "Kiloan Express", price: 12000, unit: "kg", desc: "Selesai 6 jam untuk cucian mendesak." },
@@ -95,10 +156,12 @@ const CONFIG = {
     ["Dicuci dengan rapi", "Setiap pelanggan dicuci terpisah, tidak dicampur."],
     ["Diantar kembali", "Cucian bersih, wangi, dan terlipat sampai di depan pintu."]
   ],
+  // GANTI dengan ulasan ASLI pelanggan. Tambah/hapus baris bebas, slider menyesuaikan otomatis.
   testimonials: [
-    { text: "Cucian wangi, rapi, dan selalu tepat waktu. Antar jemputnya sangat membantu.", who: "Rina, Beji" },
-    { text: "Sepatu putih saya kembali seperti baru. Harganya masuk akal.", who: "Dimas, Kukusan" },
-    { text: "Pesan lewat WhatsApp mudah, balasnya cepat. Langganan sejak awal tahun.", who: "Siti, Pondok Cina" }
+    { text: "Cucian wangi, rapi, dan selalu tepat waktu. Antar jemputnya sangat membantu.", who: "Rina, Beji", stars: 5 },
+    { text: "Sepatu putih saya kembali seperti baru. Harganya masuk akal.", who: "Dimas, Kukusan", stars: 5 },
+    { text: "Pesan lewat WhatsApp mudah, balasnya cepat. Langganan sejak awal tahun.", who: "Siti, Pondok Cina", stars: 5 },
+    { text: "Bedcover tebal pun bersih dan kering sempurna. Recommended.", who: "Andi, Tanah Baru", stars: 5 }
   ],
   faqs: [
     ["Berapa lama cucian selesai?", "Reguler 2 hari kerja. Express selesai dalam 6 jam, tergantung antrean."],
@@ -107,13 +170,15 @@ const CONFIG = {
     ["Metode pembayaran apa saja?", "Tunai, transfer bank, dan QRIS."]
   ]
 };
-/* ================================================ */
+/* ===================================================================== */
 </script>
+
+<div class="demo" id="demo" hidden>Contoh tampilan website laundry. Data dan ulasan di halaman ini hanya contoh.</div>
 
 <header>
   <div class="wrap">
     <a class="logo" href="#" id="logo"></a>
-    <nav><a href="#layanan">Layanan</a><a href="#pesan">Pesan</a><a href="#faq">FAQ</a><a href="#lokasi">Lokasi</a></nav>
+    <nav><a href="#layanan">Layanan</a><a href="#pesan">Pesan</a><a href="#testimoni">Ulasan</a><a href="#faq">FAQ</a><a href="#lokasi">Lokasi</a></nav>
     <a class="btn btn-wa btn-sm" id="topWa" target="_blank" rel="noopener">Chat WhatsApp</a>
   </div>
 </header>
@@ -125,18 +190,51 @@ const CONFIG = {
         <span class="eyebrow">Laundry antar jemput</span>
         <h1 id="h1"></h1>
         <p class="lead" id="intro"></p>
+        <div class="chips" id="chips"></div>
         <div class="cta">
           <a class="btn btn-wa" id="heroWa" target="_blank" rel="noopener">Pesan via WhatsApp</a>
-          <a class="btn btn-ghost" href="#layanan">Lihat harga</a>
+          <a class="btn btn-line" href="#layanan">Lihat harga</a>
         </div>
-        <div class="badges" id="badges"></div>
+        <div class="callnum"><span>Hubungi kami</span><a id="heroTel"></a></div>
       </div>
-      <div class="hero-card">
-        <h3>Info singkat</h3>
-        <p id="infoHours"></p>
-        <p id="infoTurn"></p>
-        <p id="infoDeliv"></p>
-        <p style="margin-top:10px"><small id="infoAreas"></small></p>
+      <div class="art">
+        <div class="ribbon" id="ribbon"></div>
+        <svg viewBox="0 0 320 340" role="img" aria-label="Ilustrasi mesin cuci dan tumpukan pakaian">
+          <defs>
+            <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc4ff"/><stop offset="1" stop-color="#1c7be0"/></linearGradient>
+            <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe8f5"/></linearGradient>
+          </defs>
+          <rect x="70" y="20" width="190" height="260" rx="22" fill="url(#body)"/>
+          <rect x="70" y="20" width="190" height="52" rx="22" fill="#eef3fb"/>
+          <circle cx="102" cy="46" r="7" fill="#0b66d6"/><circle cx="126" cy="46" r="7" fill="#ff7a1a"/>
+          <rect x="170" y="38" width="70" height="16" rx="8" fill="#cfdaec"/>
+          <circle cx="165" cy="172" r="80" fill="#c7d4e8"/>
+          <circle cx="165" cy="172" r="68" fill="url(#water)"/>
+          <path d="M98 176 q22 -16 44 0 t44 0 t44 0 v40 a68 68 0 0 1 -132 0z" fill="rgba(255,255,255,.28)"/>
+          <circle cx="140" cy="150" r="9" fill="rgba(255,255,255,.55)"/><circle cx="188" cy="198" r="6" fill="rgba(255,255,255,.55)"/><circle cx="168" cy="132" r="5" fill="rgba(255,255,255,.55)"/>
+          <rect x="52" y="262" width="226" height="22" rx="8" fill="#d2dcec"/>
+          <rect x="22" y="250" width="110" height="26" rx="8" fill="#14213d"/>
+          <rect x="30" y="226" width="98" height="26" rx="8" fill="#ffffff"/>
+          <rect x="24" y="204" width="104" height="24" rx="8" fill="#5b6578"/>
+          <rect x="34" y="184" width="90" height="22" rx="8" fill="#ff7a1a"/>
+          <circle cx="40" cy="120" r="12" fill="rgba(255,255,255,.35)"/><circle cx="288" cy="90" r="9" fill="rgba(255,255,255,.35)"/><circle cx="276" cy="140" r="6" fill="rgba(255,255,255,.35)"/>
+        </svg>
+        <div class="promo" id="promo" hidden></div>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 40 C200 80 400 0 600 30 C800 60 1000 10 1200 40 V70 H0Z" fill="#ff7a1a" opacity=".9"/>
+      <path d="M0 55 C220 20 420 80 640 50 C860 20 1020 60 1200 45 V70 H0Z" fill="#f7f9fc"/>
+    </svg>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <div class="grid">
+        <div class="si"><div class="i">🔔</div><div><b>Status</b><span class="status" id="status"><i class="dot"></i><em id="statusTxt" style="font-style:normal"></em></span></div></div>
+        <div class="si"><div class="i">🕒</div><div><b>Jam buka</b><span id="infoHours"></span></div></div>
+        <div class="si"><div class="i">⏱️</div><div><b>Estimasi selesai</b><span id="infoTurn"></span></div></div>
+        <div class="si"><div class="i">🚚</div><div><b>Antar jemput</b><span id="infoDeliv"></span></div></div>
       </div>
     </div>
   </div>
@@ -164,14 +262,14 @@ const CONFIG = {
         <p class="sub" style="margin-bottom:6px">Isi data, lalu kirim lewat WhatsApp.</p>
         <form id="orderForm">
           <label for="nama">Nama</label>
-          <input id="nama" required placeholder="Nama Anda">
+          <input id="nama" required placeholder="Nama Anda" autocomplete="name">
           <label for="layananSel">Layanan</label>
           <select id="layananSel"></select>
           <label for="alamat">Alamat jemput</label>
-          <textarea id="alamat" rows="2" required placeholder="Alamat lengkap"></textarea>
+          <textarea id="alamat" rows="2" required placeholder="Alamat lengkap" autocomplete="street-address"></textarea>
           <label for="catatan">Catatan (opsional)</label>
           <input id="catatan" placeholder="Misal: jemput sore, parfum lavender">
-          <button class="btn btn-wa" style="margin-top:16px;width:100%;justify-content:center" type="submit">Kirim pesanan via WhatsApp</button>
+          <button class="btn btn-wa" style="margin-top:16px;width:100%" type="submit">Kirim pesanan via WhatsApp</button>
         </form>
       </div>
       <div class="card">
@@ -180,17 +278,19 @@ const CONFIG = {
         <label for="calcSvc">Layanan</label>
         <select id="calcSvc"></select>
         <label for="calcQty" id="calcQtyLbl">Jumlah</label>
-        <input id="calcQty" type="number" min="1" value="5">
+        <input id="calcQty" type="number" min="1" value="5" inputmode="numeric">
         <div class="calc-out" id="calcOut"></div>
       </div>
     </div>
   </section>
 
-  <section class="alt">
+  <section class="alt" id="testimoni">
     <div class="wrap">
       <h2>Kata pelanggan</h2>
-      <p class="sub">Contoh ulasan. Ganti dengan ulasan asli klien.</p>
-      <div class="grid g3" id="testi"></div>
+      <p class="sub">Geser untuk melihat ulasan lainnya.</p>
+      <div class="slider" id="testi"></div>
+      <div class="dots" id="dots"></div>
+      <div class="reviewcta" id="reviewcta" hidden><a class="btn btn-ghost" id="reviewLink" target="_blank" rel="noopener">⭐ Tulis ulasan di Google</a></div>
     </div>
   </section>
 
@@ -207,7 +307,8 @@ const CONFIG = {
       <div>
         <h2>Lokasi &amp; kontak</h2>
         <p class="sub" id="addr"></p>
-        <p id="hoursBottom" style="margin-bottom:16px"></p>
+        <p id="hoursBottom" style="margin-bottom:6px"></p>
+        <p style="margin-bottom:16px">Area layanan: <span id="areas"></span></p>
         <a class="btn btn-wa" id="bottomWa" target="_blank" rel="noopener">Hubungi kami</a>
       </div>
       <iframe id="map" loading="lazy" title="Peta lokasi"></iframe>
@@ -219,10 +320,15 @@ const CONFIG = {
   <div class="wrap">
     <p><strong id="fName"></strong> · <span id="fAddr"></span></p>
     <p style="margin-top:6px">WhatsApp: <a id="fWa" target="_blank" rel="noopener"></a></p>
+    <p style="margin-top:10px;opacity:.7">© <span id="year"></span> <span id="fName2"></span>. Semua hak dilindungi.</p>
   </div>
 </footer>
 
 <a class="fab" id="fab" target="_blank" rel="noopener" aria-label="Chat WhatsApp">💬</a>
+<div class="bar">
+  <a class="btn btn-wa" id="barWa" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn btn-ghost" id="barTel">Telepon</a>
+</div>
 
 <script>
 (function(){
@@ -231,25 +337,49 @@ const CONFIG = {
   const rp = n => "Rp " + Number(n).toLocaleString("id-ID");
   const wa = text => "https://wa.me/" + C.phone + (text ? "?text=" + encodeURIComponent(text) : "");
   const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+  const hhmm = t => t.replace(":", ".");
 
   document.title = C.name + " - " + C.tagline;
+  if (C.demo) $("demo").hidden = false;
   $("logo").textContent = C.name;
   $("h1").textContent = C.tagline;
   $("intro").textContent = C.intro;
-  $("infoHours").textContent = "🕒 " + C.hours;
-  $("infoTurn").textContent = "⏱️ " + C.turnaround;
-  $("infoDeliv").textContent = "🚚 " + C.freeDeliveryNote;
-  $("infoAreas").textContent = "Area layanan: " + C.areas.join(", ");
+  $("infoHours").textContent = "Setiap hari, " + hhmm(C.openTime) + " - " + hhmm(C.closeTime);
+  $("infoTurn").textContent = C.turnaround;
+  $("infoDeliv").textContent = C.freeDeliveryNote;
   $("addr").textContent = C.address;
-  $("hoursBottom").textContent = "Jam buka: " + C.hours;
+  $("hoursBottom").textContent = "Jam buka: setiap hari, " + hhmm(C.openTime) + " - " + hhmm(C.closeTime);
+  $("areas").textContent = C.areas.join(", ");
   $("fName").textContent = C.name;
+  $("fName2").textContent = C.name;
   $("fAddr").textContent = C.address;
   $("fWa").textContent = C.phoneDisplay;
+  $("year").textContent = new Date().getFullYear();
+
+  const tel = "tel:+" + C.phone;
+  $("heroTel").textContent = C.phoneDisplay;
+  $("heroTel").href = tel;
+  $("barTel").href = tel;
 
   const hello = "Halo " + C.name + ", saya mau tanya layanan laundry.";
-  ["topWa","heroWa","bottomWa","fab","fWa"].forEach(id => $(id).href = wa(hello));
+  ["topWa","heroWa","bottomWa","fab","fWa","barWa"].forEach(id => $(id).href = wa(hello));
 
-  $("badges").innerHTML = C.badges.map(b => '<span class="badge">✓ ' + esc(b) + '</span>').join("");
+  $("chips").innerHTML = C.chips.map(b => '<span class="chip">✓ ' + esc(b) + '</span>').join("");
+  if (C.ribbon) $("ribbon").textContent = C.ribbon; else $("ribbon").hidden = true;
+  if (C.promo) { $("promo").hidden = false; $("promo").innerHTML = '<div><b>' + esc(C.promo.big) + '</b><small>' + esc(C.promo.small) + '</small></div>'; }
+
+  /* Status buka/tutup otomatis (WIB) */
+  (function(){
+    const parts = new Intl.DateTimeFormat("en-GB", {timeZone:"Asia/Jakarta", hour:"2-digit", minute:"2-digit", hour12:false}).formatToParts(new Date());
+    const h = +parts.find(p => p.type === "hour").value % 24, m = +parts.find(p => p.type === "minute").value;
+    const now = h * 60 + m;
+    const toMin = t => { const a = t.split(":"); return +a[0] * 60 + +a[1]; };
+    const open = toMin(C.openTime), close = toMin(C.closeTime);
+    const isOpen = open <= close ? (now >= open && now < close) : (now >= open || now < close);
+    const st = $("status");
+    st.className = "status " + (isOpen ? "open" : "closed");
+    $("statusTxt").textContent = isOpen ? "Buka sekarang, tutup " + hhmm(C.closeTime) : "Tutup, buka " + hhmm(C.openTime);
+  })();
 
   $("services").innerHTML = C.services.map(s =>
     '<div class="card"><div class="ico">' + esc(s.icon) + '</div><h3>' + esc(s.name) + '</h3>' +
@@ -260,9 +390,38 @@ const CONFIG = {
     '<div class="card"><div class="step-n">' + (i + 1) + '</div><h3>' + esc(s[0]) + '</h3><p style="color:var(--muted)">' + esc(s[1]) + '</p></div>'
   ).join("");
 
-  $("testi").innerHTML = C.testimonials.map(t =>
-    '<div class="card"><div class="stars">★★★★★</div><p class="quote">"' + esc(t.text) + '"</p><p class="who">' + esc(t.who) + '</p></div>'
+  /* Slider testimoni otomatis */
+  const track = $("testi");
+  track.innerHTML = C.testimonials.map(t =>
+    '<div class="card slide"><div class="stars">' + "★".repeat(t.stars || 5) + '</div><p class="quote">"' + esc(t.text) + '"</p><p class="who">' + esc(t.who) + '</p></div>'
   ).join("");
+  const slides = Array.from(track.children);
+  const dots = $("dots");
+  dots.innerHTML = slides.map(() => "<i></i>").join("");
+  const dotEls = Array.from(dots.children);
+  function activeIndex(){
+    const base = slides[0].offsetLeft;
+    let best = 0, bd = 1e9;
+    slides.forEach((s, i) => { const d = Math.abs(s.offsetLeft - base - track.scrollLeft); if (d < bd) { bd = d; best = i; } });
+    return best;
+  }
+  function paint(){ const a = activeIndex(); dotEls.forEach((d, i) => d.classList.toggle("on", i === a)); }
+  track.addEventListener("scroll", paint, {passive:true});
+  dotEls.forEach((d, i) => d.addEventListener("click", () => track.scrollTo({left: slides[i].offsetLeft - slides[0].offsetLeft, behavior:"smooth"})));
+  paint();
+  let paused = false, resumeT;
+  const hold = () => { paused = true; clearTimeout(resumeT); };
+  const free = () => { clearTimeout(resumeT); resumeT = setTimeout(() => paused = false, 4000); };
+  ["mouseenter","touchstart","focusin"].forEach(ev => track.addEventListener(ev, hold, {passive:true}));
+  ["mouseleave","touchend","focusout"].forEach(ev => track.addEventListener(ev, free, {passive:true}));
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && slides.length > 1) {
+    setInterval(() => {
+      if (paused || document.hidden) return;
+      const a = activeIndex(), n = (a + 1) % slides.length;
+      track.scrollTo({left: slides[n].offsetLeft - slides[0].offsetLeft, behavior:"smooth"});
+    }, 4500);
+  }
+  if (C.reviewUrl) { $("reviewcta").hidden = false; $("reviewLink").href = C.reviewUrl; }
 
   $("faqs").innerHTML = C.faqs.map(f =>
     '<details><summary>' + esc(f[0]) + '</summary><p>' + esc(f[1]) + '</p></details>'
@@ -302,7 +461,7 @@ const CONFIG = {
     "@context": "https://schema.org", "@type": "LocalBusiness", name: C.name,
     description: C.intro, telephone: "+" + C.phone,
     address: { "@type": "PostalAddress", streetAddress: C.address, addressCountry: "ID" },
-    openingHours: C.hours, areaServed: C.areas
+    openingHours: "Mo-Su " + C.openTime + "-" + C.closeTime, areaServed: C.areas
   };
   const tag = document.createElement("script");
   tag.type = "application/ld+json";
